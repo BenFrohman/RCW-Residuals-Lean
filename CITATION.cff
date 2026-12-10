@@ -12,3 +12,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.22713135"
     description: "Concept DOI for the related manuscript"
+  - type: doi
+    value: 10.5281/zenodo.25011249
+    description: 'Zenodo current version v1.6.3 (2026-12-09): Further constraints on simultaneous totient and divisor-sum jumps of length 12: the form n=p²q'

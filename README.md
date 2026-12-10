@@ -58,3 +58,14 @@ Cite as Frohman, *Further constraints on simultaneous totient and divisor-sum ju
 
 Copyright (c) 2026 Benjamin Stanley Frohman. All rights reserved.
 Released under the Apache License, Version 2.0 (see [LICENSE](LICENSE)).
+
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47098323901-5f008294/](certificates/kernel-certificate-run47098323901-5f008294/) holds the unmodified CI artifact from [run 47098323901](https://github.com/BenFrohman/RCW-Residuals-Lean/actions/runs/47098323901) on commit `5f008294` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.14.0`
+- `Build completed successfully.`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 8 theorems in 2 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 3 of 3 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937933851) are kept unchanged as history.
