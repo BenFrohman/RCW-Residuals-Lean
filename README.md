@@ -1,5 +1,7 @@
 # RCW-Residuals-Lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25687071.svg)](https://doi.org/10.5281/zenodo.25687071)
+
 [![Kernel certificate](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml) [![Layout and headers](https://github.com/BenFrohman/./actions/workflows/layout.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/layout.yml) [![Lean header](https://github.com/BenFrohman/./actions/workflows/lean-header.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/lean-header.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-brightgreen.svg)](https://orcid.org/0009-0006-7068-3718)
 
 Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff). Zenodo DOI: [10.5281/zenodo.22713135](https://doi.org/10.5281/zenodo.22713135).
@@ -69,3 +71,7 @@ Released under the Apache License, Version 2.0 (see [LICENSE](LICENSE)).
 - `RESULT: 3 of 3 modules replayed through the kernel, 0 failures`
 
 The earlier certificate files in `certificates/` (run 43937933851) are kept unchanged as history.
+
+## Paper
+
+- Published Zenodo paper (10.5281/zenodo.25687071): [standalone_v16.pdf](paper/standalone_v16.pdf)
